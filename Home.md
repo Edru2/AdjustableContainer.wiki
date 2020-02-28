@@ -47,9 +47,10 @@ Key Functions (if your container name is testCon) are:
 
 # Right-Click Menu
 Your Adjustable Container also has integrated a right-click Menu with the main key functions for easier usability.
+
 ![rightclickmenu](https://user-images.githubusercontent.com/60551052/75559899-93131a00-5a44-11ea-814a-61fef3bf1ee3.png)
 
-The right-click menu also automatically show you the possible attach position (by clicking on attach) and the possible lockStyles (by clicking on Lockstyle, 5 would be possible in theoretically, integrated are 4)
+The right-click menu also automatically show you the possible attach position (by clicking on Attach to:) and the possible lockStyles (by clicking on Lockstyle, 5 would be possible in theoretically, integrated are 4)
 
 
 
