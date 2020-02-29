@@ -40,6 +40,12 @@ Key Functions (if your container name is testCon) are:
 
 **testCon:padding(10)** -- changes how far the the container is positioned from the border of the container (standard value is 10) also depends on your lockStyle
 
+**testCon:setTitle("Title")** -- changes the containers title
+```lua
+testCon:setTitle("Test") -- title "Test" is standard green
+testCon:setTitle("Test","red") -- tilte "Test" is red
+testCon:setTitle() --resets standard title
+```
 # Additional Functions
 **Adjustable.Container.saveAll()** Saves all your Adjustable Containers at once
 
@@ -50,7 +56,7 @@ Your Adjustable Container also has integrated a right-click Menu with the main k
 
 ![rightclickmenu](https://user-images.githubusercontent.com/60551052/75559899-93131a00-5a44-11ea-814a-61fef3bf1ee3.png)
 
-The right-click menu also automatically show you the possible attach position (by clicking on Attach to:) and the possible lockStyles (by clicking on Lockstyle, 5 would be possible in theoretically, integrated are 4)
+The right-click menu also automatically shows you the possible attach position (by clicking on Attach to:) and possible lockStyles (by clicking on Lockstyle, 5 are possible, integrated are 4)
 
 
 
