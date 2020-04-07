@@ -69,7 +69,7 @@ Your Adjustable Container also has integrated a right-click Menu with the main k
 
 The right-click menu also automatically shows you the possible attach position (by clicking on Attach to:) and possible lockStyles (by clicking on Lockstyle, integrated are 4)
 # Create a Custom Menu with Custom Items
-To create a new menu element in your right click menu called "Custom" and add an items use:
+To create a new menu element in your right click menu called "Custom" and add an item to it use:
 ```lua
 testcontainer:newCustomItem(name, func)
 -- for example
