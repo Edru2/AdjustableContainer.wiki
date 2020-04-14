@@ -1,4 +1,5 @@
-Welcome to the AdjustableContainer wiki!
+This wiki is only here for nostalgic reasons as Adjustable Containers are now a part of Mudlet :smile: 
+To get to the newest informations to Adjustable Containers check this link here: https://wiki.mudlet.org/w/Manual:Geyser#Adjustable.Container
 # What are Adjustable Containers?
 Adjustable Containers are a new "GeyserClass" which can act as a container for Geyser elements with some more adjustable features.
 Adjustable means that they can: minimize, load/save, move, adjust size with your mouse, attach to borders...
